@@ -6,6 +6,8 @@
 
 🌐 **Página del skill:** [https://youtube-shorts-skills.github.io/blender-3d-shorts/](https://youtube-shorts-skills.github.io/blender-3d-shorts/) · 🔎 **Encuentra tu nicho:** [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/)
 
+> 🗓️ **Cada semana subimos skills nuevos y más nichos virales: sigue la organización en GitHub y a @youtubeforpro en X.** [github.com/youtube-shorts-skills](https://github.com/youtube-shorts-skills) · [x.com/youtubeforpro](https://x.com/youtubeforpro)
+
 ## ¿Qué es? (en 30 segundos)
 
 - Le describes una escena («un cohete de cartón que despega y se queda sin gasolina») y el skill la convierte en una animación 3D lista para subir.
@@ -184,6 +186,10 @@ El video es tuyo y original. Para monetizar sigue las políticas de YouTube: usa
 | `COMO-USAR.html` | Guía paso a paso que se instala con el skill |
 | `docs/` | Página del skill (GitHub Pages) |
 | `contenido.json + publicacion/generar.py` | Fuente única de README, página y guía |
+
+### 🗓️ Cada semana, skills nuevos
+
+Cada semana subimos skills nuevos y más nichos virales: sigue la organización en GitHub y a @youtubeforpro en X. Más skills: [github.com/youtube-shorts-skills](https://github.com/youtube-shorts-skills).
 
 <a href="https://nichos-virales.ingenieria.dev/"><img src="banner.png" alt="Encuentra tu próximo nicho viral — nichos-virales.ingenieria.dev" width="100%"></a>
 

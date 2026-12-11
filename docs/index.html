@@ -106,6 +106,7 @@ summary::after { content:"+"; position:absolute; right:4px; top:16px; font-size:
 details[open] summary::after { content:"–"; }
 details p { color:var(--tx2); margin:0 0 20px; max-width:68ch; }
 /* final cta */
+.semana-in { display:flex; justify-content:space-between; align-items:center; gap:24px; flex-wrap:wrap; }
 .final { text-align:center; background:var(--s1); border:1px solid var(--line); border-radius:var(--r3); padding:64px 24px; position:relative; overflow:hidden; }
 .final::before { content:""; position:absolute; inset:0 0 auto; height:3px; background:var(--grad); }
 .final .logo-xl { width:72px; height:72px; margin:0 auto 20px; display:block; }
@@ -150,7 +151,7 @@ footer a { color:var(--tx2); }
 <main>
 <section class="hero" style="border-top:0"><div class="wrap">
   <div>
-    <span class="eyebrow"><i aria-hidden="true"></i>Skill gratis · Claude Code y ChatGPT</span>
+    <span class="eyebrow"><i aria-hidden="true"></i>Skill gratis · Claude Code y ChatGPT · skills nuevos cada semana</span>
     <h1>Haz Shorts en 3D gratis, con una frase</h1>
     <p class="lead">Skill gratuito para Claude Code y ChatGPT que crea animaciones 3D para YouTube Shorts, Reels y TikTok con Blender por script: sin pagar video generativo, sin saber Blender, de una idea a un MP4 vertical en minutos.</p>
     <div class="botones"><a class="btn btn-pri" href="#instalar">Instalar gratis</a><a class="btn btn-sec" href="#ejemplos">Ver ejemplos</a></div>
@@ -201,6 +202,7 @@ bash render.sh plan.json salida                            # video: salida/video
   <p class="fuente">Datos de <a href="https://nichos-virales.ingenieria.dev/">nichos-virales.ingenieria.dev</a>, el directorio gratuito de 1000 canales de Shorts.</p></div></section>
 <section id="nichos"><div class="wrap"><p class="kicker">Ideas</p><h2>Nichos donde funciona</h2><ul class="nichos"><li><h3>Datos curiosos</h3><p>«¿Cuánto cabe en un elevador?»: cubos que se apilan con un contador.</p></li><li><h3>Retos visuales</h3><p>Elige la puerta, el botón o la caja correcta; revela al final.</p></li><li><h3>Física satisfactoria</h3><p>Esferas, dominós y rampas en bucle perfecto.</p></li><li><h3>Comparaciones de tamaño</h3><p>Objetos que crecen uno junto a otro hasta un remate.</p></li><li><h3>Tecnología explicada</h3><p>Cómo funciona algo, pieza por pieza, con cámara que orbita.</p></li><li><h3>Intros y logos</h3><p>Intro de 3-5 s para tu canal con tu paleta.</p></li></ul></div></section>
 <section id="faq"><div class="wrap faq"><p class="kicker">FAQ</p><h2>Preguntas frecuentes</h2><details><summary>¿Es gratis de verdad?</summary><p>Sí. El skill, Blender y FFmpeg son gratuitos, y no gasta créditos de video con IA.</p></details><details><summary>¿Necesito saber Blender?</summary><p>No. Claude o ChatGPT escriben el plan de la escena y el motor de este repo la construye y la renderiza sin abrir Blender.</p></details><details><summary>¿Funciona en Windows, Mac y Linux?</summary><p>Sí. El instalador usa Homebrew en macOS, snap o apt en Linux y winget en Windows para instalar lo que falte.</p></details><details><summary>¿Usa IA generativa de video?</summary><p>No. Todo es 3D real hecho con Blender por código; no gasta créditos de modelos de video.</p></details><details><summary>¿Cuánto tarda en renderizar?</summary><p>Depende de tu computadora. En nuestra prueba, 6 s de video a media resolución tardaron cerca de 1 minuto en una Mac con Apple Silicon; pide primero un cuadro de prueba.</p></details><details><summary>¿Tengo que marcar el video como contenido alterado o sintético en YouTube?</summary><p>YouTube pide esa etiqueta cuando el contenido parece real y podría confundir. Una animación 3D estilizada como esta normalmente no la necesita; revisa la política de YouTube para tu caso.</p></details><details><summary>¿Puedo monetizar los videos?</summary><p>El video es tuyo y original. Para monetizar sigue las políticas de YouTube: usa audio con licencia comercial y evita subir contenido repetitivo o reutilizado.</p></details></div></section>
+<section class="semana" aria-labelledby="semana-t"><div class="wrap semana-in"><div><p class="kicker">Cada semana</p><h2 id="semana-t">Skills nuevos y más nichos, cada semana</h2><p class="sm">Cada semana subimos skills nuevos y más nichos virales: sigue la organización en GitHub y a @youtubeforpro en X.</p></div><div class="botones"><a class="btn btn-sec" href="https://github.com/youtube-shorts-skills">Seguir en GitHub</a><a class="btn btn-sec" href="https://x.com/youtubeforpro">Seguir en X</a></div></div></section>
 <section><div class="wrap"><div class="final">
   <span class="logo-xl" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="YouTube Shorts Skills">
   <defs><linearGradient id="yss-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2d95"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
