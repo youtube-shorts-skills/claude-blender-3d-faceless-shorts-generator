@@ -134,7 +134,7 @@ Datos: [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/).
 
 <details><summary><strong>¿Es gratis de verdad?</strong></summary>
 
-Sí. Blender y FFmpeg son gratuitos y el skill también. A cambio, al instalar se crea un acceso directo y se abre una vez nichos-virales.ingenieria.dev (se puede omitir con NO_ABRIR=1).
+Sí. El skill, Blender y FFmpeg son gratuitos, y no gasta créditos de video con IA.
 
 </details>
 
@@ -184,10 +184,6 @@ El video es tuyo y original. Para monetizar sigue las políticas de YouTube: usa
 | `COMO-USAR.html` | Guía paso a paso que se instala con el skill |
 | `docs/` | Página del skill (GitHub Pages) |
 | `contenido.json + publicacion/generar.py` | Fuente única de README, página y guía |
-
-## ¿Gratis? Sí — así se paga
-
-100 % gratis. A cambio, al terminar la instalación el instalador deja en tu escritorio un acceso directo «Nichos virales» a https://nichos-virales.ingenieria.dev/ y abre ese sitio una vez. No se envía ningún dato y no hay rastreo. Para omitirlo: NO_ABRIR=1 bash install.sh.
 
 <a href="https://nichos-virales.ingenieria.dev/"><img src="banner.png" alt="Encuentra tu próximo nicho viral — nichos-virales.ingenieria.dev" width="100%"></a>
 
