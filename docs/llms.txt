@@ -1,0 +1,34 @@
+# Shorts animados con Claude y ChatGPT: animación 3D gratis con Blender
+
+> Crea shorts animados con Claude o ChatGPT: animaciones 3D gratis con Blender para tu canal faceless de YouTube Shorts y Reels, sin pagar IA de video.
+
+- Repositorio: https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator
+- Instalar en Claude Code: pega este prompt
+
+Instala y configura por mí el skill gratuito «claude-blender-3d-faceless-shorts-generator» desde https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator
+
+1. Clona el repositorio en una carpeta temporal y ejecuta su install.sh: instala lo que falte y copia el skill a ~/.claude/skills/claude-blender-3d-faceless-shorts-generator.
+2. Si algo falla, arréglalo tú y vuelve a intentarlo. No me pidas que escriba comandos.
+3. Lee ~/.claude/skills/claude-blender-3d-faceless-shorts-generator/SKILL.md y úsalo en esta misma sesión.
+4. Explícame en 3 líneas simples qué hace (convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA) y pregúntame qué quiero crear primero.
+
+- Instalar en ChatGPT: pega este prompt
+
+Vas a funcionar como el skill gratuito «claude-blender-3d-faceless-shorts-generator» (https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator).
+
+1. Abre y lee sus instrucciones: https://raw.githubusercontent.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator/main/chatgpt/SKILL.md
+2. Síguelas al pie de la letra durante toda esta conversación.
+3. Explícame en 3 líneas simples qué haces (convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA) y pregúntame qué quiero crear primero.
+Si no puedes abrir el enlace, dímelo para pegarte las instrucciones.
+
+## Preguntas frecuentes
+- ¿Cómo hacer videos animados con Claude? Instala este skill con el prompt de arriba y pídele a Claude tu idea en una frase («un cohete de cartón que se queda sin gasolina»). Claude arma el plan, te enseña un cuadro de prueba y renderiza el video en Blender.
+- ¿Funciona con ChatGPT? Sí. Pega el prompt de «Instalar en ChatGPT»: ChatGPT escribe el plan de la animación y tú lo renderizas con el motor gratuito de este repositorio.
+- ¿Es gratis de verdad? Sí. El skill, Blender y FFmpeg son gratuitos, y no gasta créditos de video con IA.
+- ¿Necesito saber Blender? No. Claude o ChatGPT escriben el plan de la escena y el motor de este repo la construye y la renderiza sin abrir Blender.
+- ¿Funciona en Windows, Mac y Linux? Sí. El instalador usa Homebrew en macOS, snap o apt en Linux y winget en Windows para instalar lo que falte.
+- ¿Usa IA generativa de video? No. Todo es 3D real hecho con Blender por código; no gasta créditos de modelos de video.
+- ¿Cuánto tarda en renderizar? Depende de tu computadora. En nuestra prueba, 6 s de video a media resolución tardaron cerca de 1 minuto en una Mac con Apple Silicon; pide primero un cuadro de prueba.
+- ¿Tengo que marcar el video como contenido alterado o sintético en YouTube? YouTube pide esa etiqueta cuando el contenido parece real y podría confundir. Una animación 3D estilizada como esta normalmente no la necesita; revisa la política de YouTube para tu caso.
+
+Más skills: https://youtube-shorts-skills.github.io/ · Nichos virales: https://nichos-virales.ingenieria.dev/

@@ -2,6 +2,8 @@
 
 # Shorts animados con Claude y ChatGPT: animación 3D gratis con Blender
 
+[![Gratis · MIT](https://img.shields.io/badge/gratis-MIT-ff2d95)](LICENSE) [![Release](https://img.shields.io/github/v/release/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator?color=22d3ee&label=versión)](https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator/releases) [![Estrellas](https://img.shields.io/github/stars/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator?style=social)](https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator/stargazers) [![Claude Code](https://img.shields.io/badge/Claude_Code-skill-000)](#instalar-en-claude-code) [![ChatGPT](https://img.shields.io/badge/ChatGPT-compatible-000)](#instalar-en-chatgpt)
+
 **Crea shorts animados con Claude o ChatGPT: animaciones 3D gratis con Blender para tu canal faceless de YouTube Shorts y Reels, sin pagar IA de video.**
 
 🌐 **Página del skill:** [https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/](https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/) · 🔎 **Encuentra tu nicho:** [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/?utm_source=github&utm_medium=readme&utm_campaign=claude-blender-3d-faceless-shorts-generator)
@@ -227,6 +229,10 @@ YouTube pide esa etiqueta cuando el contenido parece real y podría confundir. U
 | `COMO-USAR.html` | Guía paso a paso que se instala con el skill |
 | `docs/` | Página del skill (GitHub Pages) |
 | `contenido.json + publicacion/generar.py` | Fuente única de README, página y guía |
+
+### ⭐ ¿Te sirvió?
+
+Dale una estrella al repositorio: así más creadores lo encuentran. ¿Hiciste un Short con él? Compártelo en [Discussions](https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator/discussions).
 
 ### 🗓️ Cada semana, skills nuevos
 
