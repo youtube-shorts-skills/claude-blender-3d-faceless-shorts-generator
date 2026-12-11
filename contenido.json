@@ -1,5 +1,5 @@
 {
- "nombre": "blender-3d-shorts",
+ "nombre": "claude-blender-3d-faceless-shorts-generator",
  "titulo_seo": "Animación 3D gratis para Shorts y Reels con Claude Code, ChatGPT y Blender (sin IA de video)",
  "titular": "Haz Shorts en 3D gratis, con una frase",
  "descripcion_seo": "Skill gratuito para Claude Code y ChatGPT que crea animaciones 3D para YouTube Shorts, Reels y TikTok con Blender por script: sin pagar video generativo, sin saber Blender, de una idea a un MP4 vertical en minutos.",
@@ -31,21 +31,21 @@
  ],
  "chatgpt_instrucciones": "chatgpt/INSTRUCCIONES.md",
  "chatgpt_despues": {
-  "texto": "ChatGPT te entrega el plan.json. Para el video, descarga este repo (install.sh instala Blender y FFmpeg si faltan), guarda el plan en blender-3d-shorts/claude/scripts y ejecuta:",
-  "codigo": "cd blender-3d-shorts/claude/scripts\nblender -b -P escena.py -- plan.json salida --cuadro 30   # cuadro de prueba\nbash render.sh plan.json salida                            # video: salida/video.mp4"
+  "texto": "ChatGPT te entrega el plan.json. Para el video, descarga este repo (install.sh instala Blender y FFmpeg si faltan), guarda el plan en claude-blender-3d-faceless-shorts-generator/claude/scripts y ejecuta:",
+  "codigo": "cd claude-blender-3d-faceless-shorts-generator/claude/scripts\nblender -b -P escena.py -- plan.json salida --cuadro 30   # cuadro de prueba\nbash render.sh plan.json salida                            # video: salida/video.mp4"
  },
  "ejemplos": [
   {
    "titulo": "Tu primer Short 3D",
-   "prompt": "Usa el skill blender-3d-shorts: hazme una animación 3D vertical de 8 s de un cohete de cartón que despega y se queda sin gasolina a medio camino. Colores: azul noche, naranja y crema. Muéstrame un cuadro de prueba antes del render final."
+   "prompt": "Usa el skill claude-blender-3d-faceless-shorts-generator: hazme una animación 3D vertical de 8 s de un cohete de cartón que despega y se queda sin gasolina a medio camino. Colores: azul noche, naranja y crema. Muéstrame un cuadro de prueba antes del render final."
   },
   {
    "titulo": "Intro para tu canal",
-   "prompt": "Usa el skill blender-3d-shorts: intro 3D horizontal de 5 s para mi canal «Datos Raros». Un cubo se abre y salen letras con el nombre. Paleta morado, amarillo y negro."
+   "prompt": "Usa el skill claude-blender-3d-faceless-shorts-generator: intro 3D horizontal de 5 s para mi canal «Datos Raros». Un cubo se abre y salen letras con el nombre. Paleta morado, amarillo y negro."
   },
   {
    "titulo": "Reto visual tipo «elige la puerta»",
-   "prompt": "Usa el skill blender-3d-shorts: Short vertical de 10 s con tres puertas de colores; la cámara se acerca a cada una y al final una se abre y sale humo. Texto arriba: «¿Cuál abrirías?». Termina en un loop."
+   "prompt": "Usa el skill claude-blender-3d-faceless-shorts-generator: Short vertical de 10 s con tres puertas de colores; la cámara se acerca a cada una y al final una se abre y sale humo. Texto arriba: «¿Cuál abrirías?». Termina en un loop."
   },
   {
    "titulo": "Corregir con una frase",
@@ -187,7 +187,7 @@
    "para": "Skill para Claude Code: SKILL.md, motor scripts/ (escena.py, render.sh) y ejemplos/ (plan-ejemplo y plan-neon: metal, neón, reflejos y desenfoque)"
   },
   {
-   "ruta": "chatgpt/ + blender-3d-shorts-chatgpt.zip",
+   "ruta": "chatgpt/ + claude-blender-3d-faceless-shorts-generator-chatgpt.zip",
    "para": "El mismo skill para ChatGPT (misma plantilla) e instrucciones para un GPT personalizado"
   },
   {
@@ -223,5 +223,9 @@
    "canal": "GameToons (12.8 M suscriptores)",
    "vistas": "3.3 M"
   }
- ]
+ ],
+ "imagenes": {
+  "portada": "Wide hero shot: a glossy magenta beveled cube floating at the center inside two thin glowing neon rings (pink and cyan) at different angles, small chrome spheres and cyan cubes orbiting, glowing cyan ring on a dark pedestal, mirror reflections on the floor, shallow depth of field, lots of negative space on the left and right.",
+  "ejemplo": "Vertical frame from a viral YouTube Short made with 3D animation: a cute low-poly cardboard rocket with a tiny flame lifting off from a neon launch pad, sputtering out of fuel mid-air with a puff of smoke, playful stylized 3D, subject centered in the middle of the frame, empty space at the top and bottom thirds for captions."
+ }
 }

@@ -1,11 +1,11 @@
 ---
-name: blender-3d-shorts
+name: claude-blender-3d-faceless-shorts-generator
 description: Crea animaciones 3D para Shorts, Reels o YouTube con Blender por script (Python bpy), sin pagar video generativo: de una idea a un plan por planos, escena con primitivas, materiales toon, luz de tres puntos, cámara animada y render EEVEE a MP4. Úsalo cuando pidan «animación 3D», «video 3D con Blender», «3D sin gastar», «intro 3D», «escena 3D para un Short».
 metadata:
   plataforma: claude-code
 ---
 
-# blender-3d-shorts — animación 3D por script, sin video generativo
+# claude-blender-3d-faceless-shorts-generator — animación 3D por script, sin video generativo
 
 Todo sale de un **plan JSON** que este skill convierte en escena y render con `scripts/escena.py`. Cada cambio («más lenta», «luz
 más cálida», «otro color») se hace editando el plan, nunca a mano en Blender: así el video es reproducible.
@@ -33,7 +33,7 @@ instálalos tú sin preguntar: macOS `brew install --cask blender` / `brew insta
 5. **Revisión:** saca 3 cuadros (`ffmpeg -i salida/video.mp4 -vf "select='eq(n,15)+eq(n,90)+eq(n,170)',tile=3x1" -frames:v 1
    salida/hoja.png`), míralos y corrige lo que falle antes de entregar. Si el usuario quiere sonido, mézclalo a -14 LUFS.
 
-`<skill>` es la carpeta de este skill (normalmente `~/.claude/skills/blender-3d-shorts`).
+`<skill>` es la carpeta de este skill (normalmente `~/.claude/skills/claude-blender-3d-faceless-shorts-generator`).
 
 ## Plan
 

@@ -1,14 +1,14 @@
 ---
-name: blender-3d-shorts
-description: Crea animaciones 3D para Shorts, Reels o YouTube con Blender por script, sin pagar video generativo: de una idea a un plan por planos y un plan.json que el motor gratuito de blender-3d-shorts convierte en MP4. Úsalo cuando pidan «animación 3D», «video 3D con Blender», «3D sin gastar», «intro 3D», «escena 3D para un Short».
+name: claude-blender-3d-faceless-shorts-generator
+description: Crea animaciones 3D para Shorts, Reels o YouTube con Blender por script, sin pagar video generativo: de una idea a un plan por planos y un plan.json que el motor gratuito de claude-blender-3d-faceless-shorts-generator convierte en MP4. Úsalo cuando pidan «animación 3D», «video 3D con Blender», «3D sin gastar», «intro 3D», «escena 3D para un Short».
 metadata:
   plataforma: chatgpt
 ---
 
-# blender-3d-shorts — animación 3D por script, sin video generativo
+# claude-blender-3d-faceless-shorts-generator — animación 3D por script, sin video generativo
 
 Todo sale de un **plan JSON** que el usuario renderiza en su computadora con el motor gratuito de
-https://github.com/youtube-shorts-skills/blender-3d-shorts (`claude/scripts/escena.py` y `render.sh`). Aquí no se ejecuta Blender:
+https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator (`claude/scripts/escena.py` y `render.sh`). Aquí no se ejecuta Blender:
 tú diseñas la escena y entregas el plan listo. Cada cambio («más lenta», «luz más cálida») se hace devolviendo el plan completo
 corregido, nunca a medias.
 
@@ -24,9 +24,9 @@ corregido, nunca a medias.
    - Final con un giro: una pregunta, un objeto que no encaja, un remate irónico. Público 13+, nada infantil.
 3. **Entrega:** si puedes crear archivos, entrega `plan.json` para descargar; si no, el JSON completo en un solo bloque. Debajo,
    cómo renderizarlo:
-   - Descargar el motor: `git clone https://github.com/youtube-shorts-skills/blender-3d-shorts.git` (y `bash
-     blender-3d-shorts/install.sh` instala Blender y FFmpeg si faltan).
-   - Guardar el JSON como `plan.json` en `blender-3d-shorts/claude/scripts`.
+   - Descargar el motor: `git clone https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator.git` (y `bash
+     claude-blender-3d-faceless-shorts-generator/install.sh` instala Blender y FFmpeg si faltan).
+   - Guardar el JSON como `plan.json` en `claude-blender-3d-faceless-shorts-generator/claude/scripts`.
    - Cuadro de prueba: `blender -b -P escena.py -- plan.json salida --cuadro 30`
    - Video: `bash render.sh plan.json salida` → `salida/video.mp4`
 
