@@ -25,18 +25,41 @@
 
 ## Instalar en Claude Code
 
+Copia este prompt, pégalo en Claude Code y él instala todo solo:
+
+```text
+Instala y configura por mí el skill gratuito «blender-3d-shorts» desde https://github.com/youtube-shorts-skills/blender-3d-shorts
+
+1. Clona el repositorio en una carpeta temporal y ejecuta su install.sh: instala lo que falte y copia el skill a ~/.claude/skills/blender-3d-shorts.
+2. Si algo falla, arréglalo tú y vuelve a intentarlo. No me pidas que escriba comandos.
+3. Lee ~/.claude/skills/blender-3d-shorts/SKILL.md y úsalo en esta misma sesión.
+4. Explícame en 3 líneas simples qué hace (convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA) y pregúntame qué quiero crear primero.
+```
+
+## Instalar en ChatGPT
+
+Copia este prompt y pégalo en un chat nuevo de ChatGPT:
+
+```text
+Vas a funcionar como el skill gratuito «blender-3d-shorts» (https://github.com/youtube-shorts-skills/blender-3d-shorts).
+
+1. Abre y lee sus instrucciones: https://raw.githubusercontent.com/youtube-shorts-skills/blender-3d-shorts/main/chatgpt/SKILL.md
+2. Síguelas al pie de la letra durante toda esta conversación.
+3. Explícame en 3 líneas simples qué haces (convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA) y pregúntame qué quiero crear primero.
+Si no puedes abrir el enlace, dímelo para pegarte las instrucciones.
+```
+
+<details><summary><strong>Otras formas de instalarlo</strong></summary>
+
+**Terminal (Claude Code):**
+
 ```bash
 git clone https://github.com/youtube-shorts-skills/blender-3d-shorts.git && bash blender-3d-shorts/install.sh
 ```
 
-Instala solo lo que falte, copia el skill a `~/.claude/skills/` y te deja la guía `COMO-USAR.html`. Luego abre una sesión nueva de Claude Code.
+**ChatGPT con Skills:** descarga [`blender-3d-shorts-chatgpt.zip`](blender-3d-shorts-chatgpt.zip) y súbelo en la sección de Skills. Es el mismo skill con la misma plantilla (`plataforma: chatgpt`).
 
-## Instalar en ChatGPT
-
-El mismo skill, con la misma plantilla, en `chatgpt/` (`plataforma: chatgpt`; el de Claude dice `plataforma: claude-code`).
-
-1. Descarga [`blender-3d-shorts-chatgpt.zip`](blender-3d-shorts-chatgpt.zip) y súbelo en ChatGPT en la sección de **Skills**.
-2. Si tu cuenta aún no tiene Skills, pega estas instrucciones en un GPT personalizado (Configurar → Instrucciones):
+**GPT personalizado:** pega estas instrucciones en Configurar → Instrucciones:
 
 ```text
 Eres director de animación 3D para Shorts y Reels. Creas animaciones con Blender por script, sin video generativo, usando el
@@ -70,6 +93,8 @@ cd blender-3d-shorts/claude/scripts
 blender -b -P escena.py -- plan.json salida --cuadro 30   # cuadro de prueba
 bash render.sh plan.json salida                            # video: salida/video.mp4
 ```
+
+</details>
 
 ## Ejemplos para copiar
 
