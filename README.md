@@ -38,6 +38,13 @@ Instala y configura por mí el skill gratuito «claude-blender-3d-faceless-short
 4. Explícame en 3 líneas simples qué hace (convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA) y pregúntame qué quiero crear primero.
 ```
 
+¿Prefieres el instalador de plugins de Claude Code? Escribe esto dentro de Claude Code:
+
+```text
+/plugin marketplace add youtube-shorts-skills/shorts-skills-marketplace
+/plugin install blender-3d-faceless-shorts@youtube-shorts-skills
+```
+
 ## Instalar en ChatGPT
 
 Copia este prompt y pégalo en un chat nuevo de ChatGPT:
