@@ -15,7 +15,7 @@
 - No necesitas saber Blender: todo se arma con un archivo de texto (el plan) que Claude o ChatGPT escriben por ti.
 - Cada cambio se pide con una frase («más lenta», «luz más cálida») y se vuelve a renderizar.
 
-<p align="center"><img src="demo.gif" alt="Demo de blender-3d-shorts" width="270"></p>
+<p align="center"><img src="ejemplo.jpg" alt="Demo de blender-3d-shorts" width="270"></p>
 
 ## Para quién es
 

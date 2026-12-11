@@ -23,7 +23,7 @@
   "No necesitas saber Blender: todo se arma con un archivo de texto (el plan) que Claude o ChatGPT escriben por ti.",
   "Cada cambio se pide con una frase («más lenta», «luz más cálida») y se vuelve a renderizar."
  ],
- "demo": "demo.gif",
+ "demo": "ejemplo.jpg",
  "para_quien": [
   "Creadores de Shorts, Reels y TikTok sin cara (faceless) que quieren un look 3D propio.",
   "Canales de datos curiosos, retos o tecnología que necesitan animaciones rápidas.",
@@ -210,7 +210,6 @@
  "creditos": "Inspirado en el estilo [«Animación 3D con Claude + Blender por script»](https://x.com/finnardley/status/2129838905730228280).",
  "creditos_texto": "Inspirado en el estilo «Animación 3D con Claude + Blender por script» (@finnardley).",
  "que_hace_corto": "convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA",
- "demo_video": "demo.mp4",
  "videos_referencia": [
   {
    "id": "IeUF47BHSn4",
