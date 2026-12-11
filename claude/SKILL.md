@@ -1,6 +1,8 @@
 ---
 name: blender-3d-shorts
 description: Crea animaciones 3D para Shorts, Reels o YouTube con Blender por script (Python bpy), sin pagar video generativo: de una idea a un plan por planos, escena con primitivas, materiales toon, luz de tres puntos, cámara animada y render EEVEE a MP4. Úsalo cuando pidan «animación 3D», «video 3D con Blender», «3D sin gastar», «intro 3D», «escena 3D para un Short».
+metadata:
+  plataforma: claude-code
 ---
 
 # blender-3d-shorts — animación 3D por script, sin video generativo
