@@ -184,7 +184,7 @@
  "archivos": [
   {
    "ruta": "claude/",
-   "para": "Skill para Claude Code: SKILL.md, motor scripts/ (escena.py, render.sh) y ejemplos/"
+   "para": "Skill para Claude Code: SKILL.md, motor scripts/ (escena.py, render.sh) y ejemplos/ (plan-ejemplo y plan-neon: metal, neón, reflejos y desenfoque)"
   },
   {
    "ruta": "chatgpt/ + blender-3d-shorts-chatgpt.zip",
@@ -209,5 +209,20 @@
  ],
  "creditos": "Inspirado en el estilo [«Animación 3D con Claude + Blender por script»](https://x.com/finnardley/status/2129838905730228280).",
  "creditos_texto": "Inspirado en el estilo «Animación 3D con Claude + Blender por script» (@finnardley).",
- "que_hace_corto": "convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA"
+ "que_hace_corto": "convierte una frase en una animación 3D para Shorts y Reels con Blender, sin pagar video con IA",
+ "demo_video": "demo.mp4",
+ "videos_referencia": [
+  {
+   "id": "IeUF47BHSn4",
+   "titulo": "SIREN HEAD GIANT APOCALYPSE ESCAPE",
+   "canal": "ratki (5.4 M suscriptores)",
+   "vistas": "341 M"
+  },
+  {
+   "id": "297i_hQ7k3Q",
+   "titulo": "LORD VERITY: MASTER of AI!",
+   "canal": "GameToons (12.8 M suscriptores)",
+   "vistas": "3.3 M"
+  }
+ ]
 }

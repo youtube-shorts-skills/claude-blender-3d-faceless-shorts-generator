@@ -43,11 +43,25 @@ bg = mundo.node_tree.nodes.get("Background")
 bg.inputs[0].default_value = rgb(plan.get("fondo", "#1b1035")); bg.inputs[1].default_value = 1.0
 
 
-def material(nombre, color, toon=True):
+def material(nombre, color, toon=True, tipo=None, brillo=6.0):
+    """tipo: toon (cel shading) · pbr · metal · vidrio · neon (emits light). `toon` kept for old plans."""
+    tipo = tipo or ("toon" if toon else "pbr")
     m = bpy.data.materials.new(nombre); m.use_nodes = True
     nt = m.node_tree; nt.nodes.clear()
     salida = nt.nodes.new("ShaderNodeOutputMaterial")
-    if toon:   # cel shading: diffuse → shader-to-RGB → 3-step ramp tinted with the color
+    if tipo == "neon":
+        emi = nt.nodes.new("ShaderNodeEmission"); emi.inputs[0].default_value = rgb(color); emi.inputs[1].default_value = float(brillo)
+        nt.links.new(emi.outputs[0], salida.inputs[0]); return m
+    if tipo in ("metal", "vidrio"):
+        p = nt.nodes.new("ShaderNodeBsdfPrincipled"); p.inputs["Base Color"].default_value = rgb(color)
+        if tipo == "metal":
+            p.inputs["Metallic"].default_value = 1.0; p.inputs["Roughness"].default_value = 0.22
+        else:
+            for k in ("Transmission Weight", "Transmission"):
+                if k in p.inputs: p.inputs[k].default_value = 1.0; break
+            p.inputs["Roughness"].default_value = 0.04; p.inputs["IOR"].default_value = 1.45
+        nt.links.new(p.outputs[0], salida.inputs[0]); return m
+    if tipo == "toon":   # cel shading: diffuse → shader-to-RGB → 3-step ramp tinted with the color
         dif = nt.nodes.new("ShaderNodeBsdfDiffuse"); s2r = nt.nodes.new("ShaderNodeShaderToRGB")
         rampa = nt.nodes.new("ShaderNodeValToRGB"); rampa.color_ramp.interpolation = "CONSTANT"
         base = rgb(color); sombra = [c * 0.45 for c in base[:3]] + [1]; luz = [min(1, c * 1.25 + 0.05) for c in base[:3]] + [1]
@@ -93,7 +107,10 @@ def suavizar(ob):   # ease-in-out on every key
 
 paleta = plan.get("paleta") or ["#ff3d5a", "#ff9f1c", "#2ec4b6", "#f7f7ff"]
 for i, o in enumerate(plan.get("objetos", [])):
-    PRIM.get(o.get("tipo", "cubo"), PRIM["cubo"])()
+    if o.get("tipo") == "toro" and o.get("grosor"):   # thin neon rings: minor radius relative to a 0.5 major radius
+        bpy.ops.mesh.primitive_torus_add(major_radius=0.5, minor_radius=float(o["grosor"]), major_segments=96, minor_segments=24)
+    else:
+        PRIM.get(o.get("tipo", "cubo"), PRIM["cubo"])()
     ob = bpy.context.active_object; ob.name = o.get("nombre", f"obj{i}")
     ob.location = o.get("pos", [0, 0, 0]); ob.scale = o.get("escala", [1, 1, 1])
     ob.rotation_euler = [math.radians(x) for x in o.get("rot", [0, 0, 0])]
@@ -101,7 +118,7 @@ for i, o in enumerate(plan.get("objetos", [])):
         bpy.ops.object.shade_smooth()
     if o.get("bisel") and o.get("tipo") == "cubo":
         b = ob.modifiers.new("Bisel", "BEVEL"); b.width = float(o["bisel"]); b.segments = 3
-    ob.data.materials.append(material(ob.name, o.get("color", paleta[i % len(paleta)]), o.get("toon", True)))
+    ob.data.materials.append(material(ob.name, o.get("color", paleta[i % len(paleta)]), o.get("toon", True), o.get("material"), o.get("brillo", 6.0)))
     if o.get("padre") and o["padre"] in bpy.data.objects:   # follows its parent (e.g. a logo glued to a moving screen)
         pa = bpy.data.objects[o["padre"]]; ob.parent = pa; ob.matrix_parent_inverse = pa.matrix_world.inverted()
     for k in o.get("anim", []):
@@ -113,15 +130,42 @@ for i, t in enumerate(plan.get("texto", [])):
     ob = bpy.context.active_object; ob.data.body = t["cuerpo"]; ob.data.align_x = "CENTER"
     ob.data.size = float(t.get("tam", 0.6)); ob.data.extrude = float(t.get("grosor", 0.05))
     ob.rotation_euler = [math.radians(x) for x in t.get("rot", [90, 0, 0])]
-    ob.data.materials.append(material(f"texto{i}", t.get("color", "#ffffff"), True))
+    ob.data.materials.append(material(f"texto{i}", t.get("color", "#ffffff"), True, t.get("material"), t.get("brillo", 4.0)))
     for k in t.get("anim", []):
         clave(ob, k, fps)
     suavizar(ob)
 
+# ---------- optional reflective floor ----------
+if plan.get("suelo"):
+    sl = plan["suelo"]; bpy.ops.mesh.primitive_plane_add(size=float(sl.get("tam", 60)), location=(0, 0, float(sl.get("z", -0.85))))
+    piso = bpy.context.active_object; piso.name = "Suelo"
+    mp = bpy.data.materials.new("Suelo"); mp.use_nodes = True; pb = mp.node_tree.nodes.get("Principled BSDF")
+    pb.inputs["Base Color"].default_value = rgb(sl.get("color", "#08070d")); pb.inputs["Roughness"].default_value = float(sl.get("rugosidad", 0.12))
+    piso.data.materials.append(mp)
+
+# ---------- render options: realistic look, raytraced reflections, motion blur ----------
+ro = plan.get("render", {})
+if ro.get("realista"):
+    for vt in ("AgX", "Filmic"):
+        try:
+            sc.view_settings.view_transform = vt; break
+        except TypeError:
+            pass
+    try:
+        sc.view_settings.look = ro.get("look", "AgX - Medium High Contrast")
+    except TypeError:
+        pass
+if hasattr(sc, "eevee"):
+    for attr in ("use_raytracing", "use_ssr"):
+        if hasattr(sc.eevee, attr): setattr(sc.eevee, attr, bool(ro.get("reflejos", True)))
+    if hasattr(sc.eevee, "taa_render_samples"): sc.eevee.taa_render_samples = int(ro.get("muestras", 48))
+sc.render.use_motion_blur = bool(ro.get("motion_blur", False))
+
 # ---------- three-point lighting ----------
 for nombre, pos, energia in (("Clave", (4, -4, 6), 900), ("Relleno", (-5, -3, 3), 300), ("Contra", (0, 5, 5), 600)):
     bpy.ops.object.light_add(type="AREA", location=pos); luz = bpy.context.active_object
-    luz.name = nombre; luz.data.energy = energia; luz.data.size = 4
+    luz.name = nombre; luz.data.energy = energia * float(plan.get("luz", 1.0)); luz.data.size = 4
+    if hasattr(luz, "visible_glossy"): luz.visible_glossy = False   # no light panels mirrored on glossy floors
     c = luz.constraints.new("TRACK_TO"); c.track_axis, c.up_axis = "TRACK_NEGATIVE_Z", "UP_Y"
     bpy.ops.object.empty_add(location=(0, 0, 0)); c.target = bpy.context.active_object
 
@@ -137,6 +181,8 @@ for p in cam_plan:
     cam.data.lens = float(p.get("lente", 50)); cam.data.keyframe_insert("lens", frame=f)
 for ob in (cam, mira):
     suavizar(ob)
+if plan.get("camara", {}).get("desenfoque"):   # depth of field focused on the look-at target
+    cam.data.dof.use_dof = True; cam.data.dof.focus_object = mira; cam.data.dof.aperture_fstop = float(plan["camara"]["desenfoque"])
 
 # ---------- render ----------
 if cuadro is not None:

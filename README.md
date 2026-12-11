@@ -133,6 +133,16 @@ Hazla más lenta, con luz más cálida, y termina con un giro de cámara de 30 g
 7. **Hazlo serie** — Misma paleta, mismo personaje u objeto y el mismo tipo de pregunta en cada video: la gente vuelve por lo reconocible.
 8. **Publica 1 al día y mide** — Uno al día, a la misma hora. Revisa en YouTube Studio cuánta gente pasa del segundo 3 y cambia una sola cosa por semana.
 
+## Así se ve este estilo en un canal real
+
+[![SIREN HEAD GIANT APOCALYPSE ESCAPE](https://i.ytimg.com/vi/IeUF47BHSn4/hqdefault.jpg)](https://www.youtube.com/watch?v=IeUF47BHSn4)
+
+**SIREN HEAD GIANT APOCALYPSE ESCAPE** — ratki (5.4 M suscriptores) · 341 M vistas
+
+[![LORD VERITY: MASTER of AI!](https://i.ytimg.com/vi/297i_hQ7k3Q/hqdefault.jpg)](https://www.youtube.com/watch?v=297i_hQ7k3Q)
+
+**LORD VERITY: MASTER of AI!** — GameToons (12.8 M suscriptores) · 3.3 M vistas
+
 ## Canales de referencia
 
 Canales que ya llegan a millones con animación de personajes y objetos simples. Estúdialos para ritmo, ganchos y formato; no para copiarlos.
@@ -205,7 +215,7 @@ El video es tuyo y original. Para monetizar sigue las políticas de YouTube: usa
 
 | Archivo | Para qué |
 |---|---|
-| `claude/` | Skill para Claude Code: SKILL.md, motor scripts/ (escena.py, render.sh) y ejemplos/ |
+| `claude/` | Skill para Claude Code: SKILL.md, motor scripts/ (escena.py, render.sh) y ejemplos/ (plan-ejemplo y plan-neon: metal, neón, reflejos y desenfoque) |
 | `chatgpt/ + blender-3d-shorts-chatgpt.zip` | El mismo skill para ChatGPT (misma plantilla) e instrucciones para un GPT personalizado |
 | `install.sh + requisitos.txt` | Instalador: instala Blender y FFmpeg si faltan y copia el skill |
 | `COMO-USAR.html` | Guía paso a paso que se instala con el skill |
