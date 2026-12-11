@@ -33,7 +33,7 @@ instálalos tú sin preguntar: macOS `brew install --cask blender` / `brew insta
 5. **Revisión:** saca 3 cuadros (`ffmpeg -i salida/video.mp4 -vf "select='eq(n,15)+eq(n,90)+eq(n,170)',tile=3x1" -frames:v 1
    salida/hoja.png`), míralos y corrige lo que falle antes de entregar. Si el usuario quiere sonido, mézclalo a -14 LUFS.
 
-`<skill>` es la carpeta de este skill (normalmente `~/.claude/skills/claude-blender-3d-faceless-shorts-generator`).
+`<skill>` es la carpeta de este skill: `${CLAUDE_PLUGIN_ROOT}` si se instaló como plugin, o `~/.claude/skills/claude-blender-3d-faceless-shorts-generator`.
 
 ## Plan
 

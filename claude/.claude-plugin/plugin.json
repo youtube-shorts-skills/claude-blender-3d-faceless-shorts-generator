@@ -1,0 +1,24 @@
+{
+  "name": "blender-3d-faceless-shorts",
+  "description": "Crea shorts animados con Claude o ChatGPT: animaciones 3D gratis con Blender para tu canal faceless de YouTube Shorts y Reels, sin pagar IA de video.",
+  "author": {
+    "name": "YouTube Shorts Skills",
+    "email": "shorts@virales.hostingfor.space",
+    "url": "https://github.com/youtube-shorts-skills"
+  },
+  "homepage": "https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/",
+  "repository": "https://github.com/youtube-shorts-skills/claude-blender-3d-faceless-shorts-generator",
+  "license": "MIT",
+  "keywords": [
+    "shorts animados con claude",
+    "animaciones 3d con ia gratis",
+    "crear shorts animados con claude",
+    "reels animados con claude",
+    "canal faceless con claude",
+    "como hacer videos animados con claude",
+    "animacion blender con ia",
+    "skills claude code",
+    "skills claude gratis",
+    "claude code para youtube"
+  ]
+}
