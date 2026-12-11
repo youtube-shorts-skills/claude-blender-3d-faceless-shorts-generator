@@ -1,8 +1,8 @@
-<a href="https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/"><img src="portada.jpg" alt="Animación 3D gratis para Shorts y Reels con Claude Code, ChatGPT y Blender (sin IA de video)" width="100%"></a>
+<a href="https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/"><img src="portada.jpg" alt="Shorts animados con Claude y ChatGPT: animación 3D gratis con Blender" width="100%"></a>
 
-# Animación 3D gratis para Shorts y Reels con Claude Code, ChatGPT y Blender (sin IA de video)
+# Shorts animados con Claude y ChatGPT: animación 3D gratis con Blender
 
-**Skill gratuito para Claude Code y ChatGPT que crea animaciones 3D para YouTube Shorts, Reels y TikTok con Blender por script: sin pagar video generativo, sin saber Blender, de una idea a un MP4 vertical en minutos.**
+**Crea shorts animados con Claude o ChatGPT: animaciones 3D gratis con Blender para tu canal faceless de YouTube Shorts y Reels, sin pagar IA de video.**
 
 🌐 **Página del skill:** [https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/](https://youtube-shorts-skills.github.io/claude-blender-3d-faceless-shorts-generator/) · 🔎 **Encuentra tu nicho:** [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/?utm_source=github&utm_medium=readme&utm_campaign=claude-blender-3d-faceless-shorts-generator)
 
@@ -122,7 +122,7 @@ Usa el skill claude-blender-3d-faceless-shorts-generator: Short vertical de 10 s
 Hazla más lenta, con luz más cálida, y termina con un giro de cámara de 30 grados.
 ```
 
-## Cómo hacer Reels y Shorts con este estilo
+## Cómo hacer shorts animados con Claude, paso a paso
 
 1. **Elige un nicho con demanda** — Antes de animar, busca un nicho donde el 3D simple ya funcione (datos curiosos, retos visuales, tecnología). Revisa canales y vistas en nichos-virales.ingenieria.dev.
 2. **Gancho en el primer segundo** — Algo ya se está moviendo en el cuadro 1 y un texto grande plantea la pregunta. Nada de intros lentas.
@@ -133,7 +133,7 @@ Hazla más lenta, con luz más cálida, y termina con un giro de cámara de 30 g
 7. **Hazlo serie** — Misma paleta, mismo personaje u objeto y el mismo tipo de pregunta en cada video: la gente vuelve por lo reconocible.
 8. **Publica 1 al día y mide** — Uno al día, a la misma hora. Revisa en YouTube Studio cuánta gente pasa del segundo 3 y cambia una sola cosa por semana.
 
-## Así se ve este estilo en un canal real
+## Animación 3D en un canal real con millones de vistas
 
 [![SIREN HEAD GIANT APOCALYPSE ESCAPE](https://i.ytimg.com/vi/IeUF47BHSn4/hqdefault.jpg)](https://www.youtube.com/watch?v=IeUF47BHSn4)
 
@@ -143,7 +143,7 @@ Hazla más lenta, con luz más cálida, y termina con un giro de cámara de 30 g
 
 **LORD VERITY: MASTER of AI!** — GameToons (12.8 M suscriptores) · 3.3 M vistas
 
-## Canales de referencia
+## Canales faceless de animación 3D que ya lo hacen
 
 Canales que ya llegan a millones con animación de personajes y objetos simples. Estúdialos para ritmo, ganchos y formato; no para copiarlos.
 
@@ -156,7 +156,7 @@ Canales que ya llegan a millones con animación de personajes y objetos simples.
 
 Datos: [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/?utm_source=github&utm_medium=readme&utm_campaign=claude-blender-3d-faceless-shorts-generator).
 
-## Nichos donde funciona
+## Nichos faceless para shorts animados en 3D
 
 | Nicho | Idea de Short |
 |---|---|
@@ -168,6 +168,18 @@ Datos: [nichos-virales.ingenieria.dev](https://nichos-virales.ingenieria.dev/?ut
 | Intros y logos | Intro de 3-5 s para tu canal con tu paleta. |
 
 ## Preguntas frecuentes
+
+<details><summary><strong>¿Cómo hacer videos animados con Claude?</strong></summary>
+
+Instala este skill con el prompt de arriba y pídele a Claude tu idea en una frase («un cohete de cartón que se queda sin gasolina»). Claude arma el plan, te enseña un cuadro de prueba y renderiza el video en Blender.
+
+</details>
+
+<details><summary><strong>¿Funciona con ChatGPT?</strong></summary>
+
+Sí. Pega el prompt de «Instalar en ChatGPT»: ChatGPT escribe el plan de la animación y tú lo renderizas con el motor gratuito de este repositorio.
+
+</details>
 
 <details><summary><strong>¿Es gratis de verdad?</strong></summary>
 
@@ -205,12 +217,6 @@ YouTube pide esa etiqueta cuando el contenido parece real y podría confundir. U
 
 </details>
 
-<details><summary><strong>¿Puedo monetizar los videos?</strong></summary>
-
-El video es tuyo y original. Para monetizar sigue las políticas de YouTube: usa audio con licencia comercial y evita subir contenido repetitivo o reutilizado.
-
-</details>
-
 ## Qué hay dentro
 
 | Archivo | Para qué |
@@ -230,6 +236,6 @@ Cada semana subimos skills nuevos y más nichos virales: sigue la organización 
 
 ---
 
-**Palabras clave:** animación 3D gratis, Blender por script, Claude Code Blender, ChatGPT Blender, hacer Shorts 3D, Reels animados, video 3D sin IA generativa, skill de Claude, canal faceless 3D, animación para YouTube Shorts, Blender Python bpy, intro 3D para YouTube
+**Palabras clave:** shorts animados con claude, animaciones 3d con ia gratis, crear shorts animados con claude, reels animados con claude, canal faceless con claude, como hacer videos animados con claude, animacion blender con ia, skills claude code, skills claude gratis, claude code para youtube, blender mcp, claude blender skill, faceless youtube shorts generator, youtube shorts 3d animation
 
 Inspirado en el estilo [«Animación 3D con Claude + Blender por script»](https://x.com/finnardley/status/2129838905730228280). Hecho por [Ingenieria.dev](https://ingenieria.dev) · Licencia MIT · Más skills: [github.com/youtube-shorts-skills](https://github.com/youtube-shorts-skills)
