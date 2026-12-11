@@ -1,0 +1,71 @@
+{
+ "nombre": "blender-3d-shorts",
+ "titulo_seo": "Animación 3D gratis para Shorts y Reels con Claude Code, ChatGPT y Blender (sin IA de video)",
+ "titular": "Haz Shorts en 3D gratis, con una frase",
+ "descripcion_seo": "Skill gratuito para Claude Code y ChatGPT que crea animaciones 3D para YouTube Shorts, Reels y TikTok con Blender por script: sin pagar video generativo, sin saber Blender, de una idea a un MP4 vertical en minutos.",
+ "keywords": ["animación 3D gratis", "Blender por script", "Claude Code Blender", "ChatGPT Blender", "hacer Shorts 3D", "Reels animados", "video 3D sin IA generativa", "skill de Claude", "canal faceless 3D", "animación para YouTube Shorts", "Blender Python bpy", "intro 3D para YouTube"],
+ "que_es": [
+  "Le describes una escena («un cohete de cartón que despega y se queda sin gasolina») y el skill la convierte en una animación 3D lista para subir.",
+  "Usa Blender, que es gratis: no pagas créditos de video con IA.",
+  "No necesitas saber Blender: todo se arma con un archivo de texto (el plan) que Claude o ChatGPT escriben por ti.",
+  "Cada cambio se pide con una frase («más lenta», «luz más cálida») y se vuelve a renderizar."
+ ],
+ "demo": "demo.gif",
+ "para_quien": [
+  "Creadores de Shorts, Reels y TikTok sin cara (faceless) que quieren un look 3D propio.",
+  "Canales de datos curiosos, retos o tecnología que necesitan animaciones rápidas.",
+  "Quien quiere una intro o logo animado en 3D para su canal sin pagar a un animador."
+ ],
+ "chatgpt_instrucciones": "chatgpt/INSTRUCCIONES.md",
+ "chatgpt_despues": {"texto": "ChatGPT te entrega el plan.json. Para el video, descarga este repo (install.sh instala Blender y FFmpeg si faltan), guarda el plan en blender-3d-shorts/claude/scripts y ejecuta:", "codigo": "cd blender-3d-shorts/claude/scripts\nblender -b -P escena.py -- plan.json salida --cuadro 30   # cuadro de prueba\nbash render.sh plan.json salida                            # video: salida/video.mp4"},
+ "ejemplos": [
+  {"titulo": "Tu primer Short 3D", "prompt": "Usa el skill blender-3d-shorts: hazme una animación 3D vertical de 8 s de un cohete de cartón que despega y se queda sin gasolina a medio camino. Colores: azul noche, naranja y crema. Muéstrame un cuadro de prueba antes del render final."},
+  {"titulo": "Intro para tu canal", "prompt": "Usa el skill blender-3d-shorts: intro 3D horizontal de 5 s para mi canal «Datos Raros». Un cubo se abre y salen letras con el nombre. Paleta morado, amarillo y negro."},
+  {"titulo": "Reto visual tipo «elige la puerta»", "prompt": "Usa el skill blender-3d-shorts: Short vertical de 10 s con tres puertas de colores; la cámara se acerca a cada una y al final una se abre y sale humo. Texto arriba: «¿Cuál abrirías?». Termina en un loop."},
+  {"titulo": "Corregir con una frase", "prompt": "Hazla más lenta, con luz más cálida, y termina con un giro de cámara de 30 grados."}
+ ],
+ "como_hacer_reels": [
+  {"titulo": "Elige un nicho con demanda", "texto": "Antes de animar, busca un nicho donde el 3D simple ya funcione (datos curiosos, retos visuales, tecnología). Revisa canales y vistas en nichos-virales.ingenieria.dev."},
+  {"titulo": "Gancho en el primer segundo", "texto": "Algo ya se está moviendo en el cuadro 1 y un texto grande plantea la pregunta. Nada de intros lentas."},
+  {"titulo": "Duración corta y en loop", "texto": "Entre 8 y 15 s. Haz que el último cuadro empate con el primero para que el Short se repita solo."},
+  {"titulo": "Un plano nuevo cada 2-3 segundos", "texto": "Acércate, gira 20-30° o cambia de objeto. El movimiento constante sostiene la retención."},
+  {"titulo": "Texto legible en la zona segura", "texto": "Títulos grandes en el centro; deja libres el 15 % de arriba y el 20 % de abajo, donde YouTube pone botones."},
+  {"titulo": "Sonido con licencia", "texto": "Música o efectos con uso comercial (biblioteca de audio de YouTube o tu plan de pago), mezclados a -14 LUFS."},
+  {"titulo": "Hazlo serie", "texto": "Misma paleta, mismo personaje u objeto y el mismo tipo de pregunta en cada video: la gente vuelve por lo reconocible."},
+  {"titulo": "Publica 1 al día y mide", "texto": "Uno al día, a la misma hora. Revisa en YouTube Studio cuánta gente pasa del segundo 3 y cambia una sola cosa por semana."}
+ ],
+ "canales_intro": "Canales que ya llegan a millones con animación de personajes y objetos simples. Estúdialos para ritmo, ganchos y formato; no para copiarlos.",
+ "canales_referencia": [
+  {"nombre": "GameToons", "youtube": "https://www.youtube.com/@GameToonsOfficial", "ficha": "https://nichos-virales.ingenieria.dev/canales/gametoonsofficial", "nicho": "animación de videojuegos", "suscriptores": "12.8 M", "idioma": "inglés", "por_que": "Personajes 3D sencillos con humor y lógica de videojuego: mucho con muy poco detalle."},
+  {"nombre": "ratki", "youtube": "https://www.youtube.com/@ratkidz", "ficha": "https://nichos-virales.ingenieria.dev/canales/ratkidz", "nicho": "animación estilo Minecraft", "suscriptores": "5.4 M", "idioma": "inglés", "por_que": "Mundo de bloques (primitivas puras) y una historia clara en cada video."},
+  {"nombre": "Deimoss", "youtube": "https://www.youtube.com/@Deimoss1YT", "ficha": "https://nichos-virales.ingenieria.dev/canales/deimoss1yt", "nicho": "misterios animados", "suscriptores": "3.7 M", "idioma": "español", "por_que": "Misterio y curiosidad en español: el gancho es la pregunta, no el realismo."},
+  {"nombre": "Game Red ball", "youtube": "https://www.youtube.com/@GameRedballs", "ficha": "https://nichos-virales.ingenieria.dev/canales/gameredballs", "nicho": "juegos con física", "suscriptores": "1.7 M", "idioma": "inglés", "por_que": "Una esfera, obstáculos y física: el tipo de escena que este skill arma con primitivas."}
+ ],
+ "nichos": [
+  {"nicho": "Datos curiosos", "idea": "«¿Cuánto cabe en un elevador?»: cubos que se apilan con un contador."},
+  {"nicho": "Retos visuales", "idea": "Elige la puerta, el botón o la caja correcta; revela al final."},
+  {"nicho": "Física satisfactoria", "idea": "Esferas, dominós y rampas en bucle perfecto."},
+  {"nicho": "Comparaciones de tamaño", "idea": "Objetos que crecen uno junto a otro hasta un remate."},
+  {"nicho": "Tecnología explicada", "idea": "Cómo funciona algo, pieza por pieza, con cámara que orbita."},
+  {"nicho": "Intros y logos", "idea": "Intro de 3-5 s para tu canal con tu paleta."}
+ ],
+ "faq": [
+  {"q": "¿Es gratis de verdad?", "a": "Sí. Blender y FFmpeg son gratuitos y el skill también. A cambio, al instalar se crea un acceso directo y se abre una vez nichos-virales.ingenieria.dev (se puede omitir con NO_ABRIR=1)."},
+  {"q": "¿Necesito saber Blender?", "a": "No. Claude o ChatGPT escriben el plan de la escena y el motor de este repo la construye y la renderiza sin abrir Blender."},
+  {"q": "¿Funciona en Windows, Mac y Linux?", "a": "Sí. El instalador usa Homebrew en macOS, snap o apt en Linux y winget en Windows para instalar lo que falte."},
+  {"q": "¿Usa IA generativa de video?", "a": "No. Todo es 3D real hecho con Blender por código; no gasta créditos de modelos de video."},
+  {"q": "¿Cuánto tarda en renderizar?", "a": "Depende de tu computadora. En nuestra prueba, 6 s de video a media resolución tardaron cerca de 1 minuto en una Mac con Apple Silicon; pide primero un cuadro de prueba."},
+  {"q": "¿Tengo que marcar el video como contenido alterado o sintético en YouTube?", "a": "YouTube pide esa etiqueta cuando el contenido parece real y podría confundir. Una animación 3D estilizada como esta normalmente no la necesita; revisa la política de YouTube para tu caso."},
+  {"q": "¿Puedo monetizar los videos?", "a": "El video es tuyo y original. Para monetizar sigue las políticas de YouTube: usa audio con licencia comercial y evita subir contenido repetitivo o reutilizado."}
+ ],
+ "archivos": [
+  {"ruta": "claude/", "para": "Skill para Claude Code: SKILL.md, motor scripts/ (escena.py, render.sh) y ejemplos/"},
+  {"ruta": "chatgpt/ + blender-3d-shorts-chatgpt.zip", "para": "El mismo skill para ChatGPT (misma plantilla) e instrucciones para un GPT personalizado"},
+  {"ruta": "install.sh + requisitos.txt", "para": "Instalador: instala Blender y FFmpeg si faltan y copia el skill"},
+  {"ruta": "COMO-USAR.html", "para": "Guía paso a paso que se instala con el skill"},
+  {"ruta": "docs/", "para": "Página del skill (GitHub Pages)"},
+  {"ruta": "contenido.json + publicacion/generar.py", "para": "Fuente única de README, página y guía"}
+ ],
+ "creditos": "Inspirado en el estilo [«Animación 3D con Claude + Blender por script»](https://x.com/finnardley/status/2129838905730228280).",
+ "creditos_texto": "Inspirado en el estilo «Animación 3D con Claude + Blender por script» (@finnardley)."
+}
