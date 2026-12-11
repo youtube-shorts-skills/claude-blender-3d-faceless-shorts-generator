@@ -8,7 +8,7 @@ Skill gratuito para **Claude Code** (y receta para **ChatGPT**) que crea **anima
 
 Cada escena es un archivo JSON: para cambiar algo («más lenta», «luz más cálida») se corrige el plan con una frase y se vuelve a renderizar. Nada se hace a mano en Blender.
 
-**Requisitos:** [Blender](https://www.blender.org/download/) 4.2+ y [FFmpeg](https://ffmpeg.org/download.html) en el PATH.
+**Requisitos:** [Blender](https://www.blender.org/download/) 4.2+ y [FFmpeg](https://ffmpeg.org/download.html). No hace falta instalarlos antes: `install.sh` detecta lo que falta y lo instala (Homebrew en macOS, snap/apt en Linux, winget en Windows).
 
 ---
 
@@ -71,6 +71,7 @@ bash render.sh plan.json salida                            # video final: salida
 | `skill/scripts/escena.py` | Motor: lee el plan y arma la escena en Blender (primitivas, toon/PBR, luz de 3 puntos, cámara con keyframes, EEVEE) |
 | `skill/scripts/render.sh` | Render completo a MP4 (H.264) con FFmpeg |
 | `skill/ejemplos/plan-ejemplo.json` | El plan de la demo |
+| `requisitos.txt` | Herramientas que `install.sh` instala si faltan |
 | `chatgpt/INSTRUCCIONES.md` | Las instrucciones para ChatGPT, en un archivo |
 | `COMO-USAR.html` | Guía paso a paso que se instala con el skill (se genera con `guia/generar.py` desde `guia/guia.json`) |
 

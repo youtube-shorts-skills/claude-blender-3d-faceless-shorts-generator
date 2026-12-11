@@ -1,0 +1,3 @@
+# comando|brew|apt|snap|winget
+blender|cask:blender|blender|blender --classic|BlenderFoundation.Blender
+ffmpeg|ffmpeg|ffmpeg|-|Gyan.FFmpeg

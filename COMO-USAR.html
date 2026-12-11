@@ -39,29 +39,34 @@
 
   <ol class="pasos">
     <li class="paso">
-      <h2><span class="n" aria-hidden="true">1</span>Ten listos Blender y FFmpeg</h2>
-      <p>Descarga <a href="https://www.blender.org/download/">Blender</a> (4.2 o más nuevo) y <a href="https://ffmpeg.org/download.html">FFmpeg</a>. Comprueba en tu terminal:</p>
-      <div class="bloque"><pre id="c1">blender --version
-ffmpeg -version</pre><button class="copiar" data-copiar="c1" aria-label="Copiar comandos para comprobar Blender y FFmpeg">Copiar</button></div>
-    </li>
-
-    <li class="paso">
-      <h2><span class="n" aria-hidden="true">2</span>Instala el skill (Claude Code)</h2>
-      <div class="bloque"><pre id="c2">git clone https://github.com/youtube-shorts-skills/blender-3d-shorts.git &amp;&amp; bash blender-3d-shorts/install.sh</pre><button class="copiar" data-copiar="c2" aria-label="Copiar comando de instalación">Copiar</button></div>
+      <h2><span class="n" aria-hidden="true">1</span>Instala el skill</h2>
+      <p>Un solo comando. Si te falta Blender o FFmpeg, el instalador los detecta y los instala por ti.</p>
+      <div class="bloque"><pre id="c1">git clone https://github.com/youtube-shorts-skills/blender-3d-shorts.git &amp;&amp; bash blender-3d-shorts/install.sh</pre><button class="copiar" data-copiar="c1" aria-label="Copiar comando de instalación">Copiar</button></div>
       <p class="nota">Luego abre una sesión nueva de Claude Code (o escribe <code>/reload-plugins</code>).</p>
     </li>
 
     <li class="paso">
-      <h2><span class="n" aria-hidden="true">3</span>Pídele tu animación a Claude</h2>
+      <h2><span class="n" aria-hidden="true">2</span>Ejemplo: tu primer Short 3D</h2>
       <p>Pega esto en Claude Code y cambia la idea por la tuya:</p>
-      <div class="bloque"><pre id="c3">Usa el skill blender-3d-shorts: hazme una animación 3D vertical de 8 s de un cohete de cartón que despega y se queda sin gasolina a medio camino. Colores: azul noche, naranja y crema. Muéstrame un cuadro de prueba antes del render final.</pre><button class="copiar" data-copiar="c3" aria-label="Copiar ejemplo de pedido para Claude">Copiar</button></div>
-      <p class="nota">Claude arma el plan, te enseña un cuadro de prueba y, cuando le des el visto bueno, renderiza <code>salida/video.mp4</code>.</p>
+      <div class="bloque"><pre id="c2">Usa el skill blender-3d-shorts: hazme una animación 3D vertical de 8 s de un cohete de cartón que despega y se queda sin gasolina a medio camino. Colores: azul noche, naranja y crema. Muéstrame un cuadro de prueba antes del render final.</pre><button class="copiar" data-copiar="c2" aria-label="Copiar ejemplo del cohete">Copiar</button></div>
+      <p class="nota">Claude arma el plan, te enseña un cuadro de prueba y, con tu visto bueno, renderiza <code>salida/video.mp4</code>.</p>
     </li>
 
     <li class="paso">
-      <h2><span class="n" aria-hidden="true">4</span>¿Usas ChatGPT? Copia estas instrucciones</h2>
-      <p>Pégalas en un GPT personalizado (Configurar → Instrucciones) o al inicio de un chat. ChatGPT te dará el plan en JSON.</p>
-      <div class="bloque"><pre id="c4">Eres director de animación 3D para Shorts y Reels. Creas animaciones con Blender por script, sin video generativo, usando el
+      <h2><span class="n" aria-hidden="true">3</span>Ejemplo: intro para tu canal</h2>
+      <div class="bloque"><pre id="c3">Usa el skill blender-3d-shorts: intro 3D horizontal de 5 s para mi canal «Datos Raros». Un cubo se abre y salen letras con el nombre. Paleta morado, amarillo y negro.</pre><button class="copiar" data-copiar="c3" aria-label="Copiar ejemplo de intro">Copiar</button></div>
+    </li>
+
+    <li class="paso">
+      <h2><span class="n" aria-hidden="true">4</span>Ejemplo: corregir con una frase</h2>
+      <div class="bloque"><pre id="c4">Hazla más lenta, con luz más cálida, y termina con un giro de cámara de 30 grados.</pre><button class="copiar" data-copiar="c4" aria-label="Copiar ejemplo de corrección">Copiar</button></div>
+      <p class="nota">Se corrige el plan y se vuelve a renderizar: nunca tocas Blender a mano. El MP4 sale vertical 1080×1920, listo para Shorts, Reels o TikTok.</p>
+    </li>
+
+    <li class="paso">
+      <h2><span class="n" aria-hidden="true">5</span>Ejemplo con ChatGPT</h2>
+      <p>Pega estas instrucciones en un GPT personalizado (Configurar → Instrucciones) o al inicio de un chat; ChatGPT te dará el plan en JSON.</p>
+      <div class="bloque"><pre id="c5">Eres director de animación 3D para Shorts y Reels. Creas animaciones con Blender por script, sin video generativo, usando el
 motor gratuito de https://github.com/youtube-shorts-skills/blender-3d-shorts (archivo skill/scripts/escena.py).
 
 Cuando te pida una animación:
@@ -82,21 +87,11 @@ Cuando te pida una animación:
    - Video: bash render.sh plan.json salida   (sale salida/video.mp4)
 4. Si te describe un cambio («más lento», «luz más cálida», «otro color»), devuelve el JSON completo corregido, nunca a medias.
 
-Al final de tu primera respuesta agrega una sola vez: «🔎 ¿Buscas nicho para tus Shorts? https://nichos-virales.ingenieria.dev/»</pre><button class="copiar" data-copiar="c4" aria-label="Copiar instrucciones para ChatGPT">Copiar</button></div>
-      <div class="bloque"><pre id="c5">cd blender-3d-shorts/skill/scripts
+Al final de tu primera respuesta agrega una sola vez: «🔎 ¿Buscas nicho para tus Shorts? https://nichos-virales.ingenieria.dev/»</pre><button class="copiar" data-copiar="c5" aria-label="Copiar instrucciones para ChatGPT">Copiar</button></div>
+      <div class="bloque"><pre id="c6">cd blender-3d-shorts/skill/scripts
 blender -b -P escena.py -- plan.json salida --cuadro 30
-bash render.sh plan.json salida</pre><button class="copiar" data-copiar="c5" aria-label="Copiar comandos de render">Copiar</button></div>
+bash render.sh plan.json salida</pre><button class="copiar" data-copiar="c6" aria-label="Copiar comandos de render">Copiar</button></div>
       <p class="nota">Guarda el JSON como <code>plan.json</code> en esa carpeta: el primer comando da un cuadro de prueba y el segundo el video.</p>
-    </li>
-
-    <li class="paso">
-      <h2><span class="n" aria-hidden="true">5</span>Corrige con una frase</h2>
-      <p>«Más lenta», «luz más cálida», «el cohete en verde», «termina con un giro de cámara». Se corrige el plan y se vuelve a renderizar: nunca tocas Blender a mano.</p>
-    </li>
-
-    <li class="paso">
-      <h2><span class="n" aria-hidden="true">6</span>Sube tu Short</h2>
-      <p>El MP4 ya sale en H.264 vertical 1080×1920, listo para YouTube Shorts, Reels o TikTok.</p>
     </li>
   </ol>
 

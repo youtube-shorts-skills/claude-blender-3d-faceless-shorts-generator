@@ -8,8 +8,9 @@ description: Crea animaciones 3D para Shorts, Reels o YouTube con Blender por sc
 Todo sale de un **plan JSON** que este skill convierte en escena y render con `scripts/escena.py`. Cada cambio («más lenta», «luz
 más cálida», «otro color») se hace editando el plan, nunca a mano en Blender: así el video es reproducible.
 
-**Requisitos:** Blender 4.2 o más nuevo y FFmpeg en el PATH. Compruébalo con `blender --version` y `ffmpeg -version`; si falta
-alguno, dile al usuario cómo instalarlo (blender.org, `brew install ffmpeg`, `apt install ffmpeg`, `winget install ffmpeg`).
+**Requisitos:** Blender 4.2+ y FFmpeg (`install.sh` los instala si faltan). Si `blender --version` o `ffmpeg -version` fallan,
+instálalos tú sin preguntar: macOS `brew install --cask blender` / `brew install ffmpeg`; Linux `sudo snap install blender --classic` /
+`sudo apt-get install -y ffmpeg`; Windows `winget install -e --id BlenderFoundation.Blender` / `winget install -e --id Gyan.FFmpeg`.
 
 ## Flujo
 
